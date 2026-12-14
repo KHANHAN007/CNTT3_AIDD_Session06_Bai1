@@ -2,8 +2,6 @@
 
 Repo mặc định là **app-b**. Lượt A được giữ ở nhánh [experiment-a](https://github.com/DynamicND/HN-KS24-CNTT3_AIDD_Session06_Bai01/tree/experiment-a); hai repo cục bộ độc lập trong hai thư mục ngang hàng. [comparison.md](comparison.md) ghi đủ 12 quyết định, kết quả trước/sau sửa và giới hạn thử nghiệm.
 
-![Phòng họp A và B](evidence/compare-rooms.png)
-![Lịch của tôi A và B](evidence/compare-my-bookings.png)
 
 ## Chạy app
 
