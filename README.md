@@ -24,8 +24,7 @@ Mở http://localhost:5190. API mặc định 5191; `npm run build` tạo dist. 
 
 ## Bằng chứng và kiểm lại
 
-- [AGENTS.md](AGENTS.md), [ảnh tham chiếu](docs/design), [so sánh đã điền](comparison.md).
-- [Ảnh hủy rồi tải lại](evidence/compare-cancel-reload.png), [form sau sửa](evidence/compare-booking-form.png), ảnh mobile và JSON kết quả trong evidence/a và evidence/b.
+- [AGENTS.md](AGENTS.md).
 - Ảnh B trước sửa giữ trong evidence/b-before-fix. Tên “Kiểm thử…” chỉ là dữ liệu phát sinh lúc kiểm, không phải seed sản phẩm.
 - Prompt A/B giống từng byte; agent không commit theo prompt, agent điều phối commit sau kiểm thử theo yêu cầu bài tập.
 - Lượt A/B dùng agent mới không kế thừa lịch sử; không khẳng định đã mở hội thoại Antigravity hay người học đã tự đọc duyệt AGENTS.md.
